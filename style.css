@@ -1,0 +1,159 @@
+/* ==========================================
+   1. GLOBAL BODY STYLES (Light Theme by Default)
+   ========================================== */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f6f9;       /* Light gray background */
+  color: #1e293b;                  /* Dark gray text */
+  max-width: 600px;                /* Keeps the page from stretching too wide */
+  margin: 40px auto;               /* Centers the entire dashboard on the screen */
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+  color: #4f46e5;                  /* Indigo blue title */
+  margin-bottom: 20px;
+}
+
+h2 {
+  margin-top: 30px;
+  border-bottom: 2px solid #e2e8f0; /* Light line under section headers */
+  padding-bottom: 5px;
+}
+
+p {
+  color: #64748b;                  /* Muted text color */
+}
+
+
+/* ==========================================
+   2. THREE MASTER THEME CLASSES
+   ========================================== */
+/* Dark Theme */
+body.dark-theme {
+  background-color: #0f172a;       /* Dark background */
+  color: #f8fafc;                  /* Light text */
+}
+
+/* Blue Theme */
+body.blue-theme {
+  background-color: #e0f2fe;       /* Light blue background */
+  color: #0369a1;                  /* Dark blue text */
+}
+
+
+/* ==========================================
+   3. FOCUS CONTAINER (Clock & Welcome Box)
+   ========================================== */
+.container {
+  background-color: #ffffff;       /* White card background */
+  padding: 20px;
+  border-radius: 12px;             /* Rounded corners */
+  text-align: center;
+  margin-bottom: 20px;
+  border: 1px solid #e2e8f0;       /* Thin light border */
+}
+
+/* Styles specifically for paragraphs inside the welcome container */
+.container p {
+  font-size: 24px;
+  font-weight: bold;
+  color: #4f46e5;
+}
+
+#clock {
+  font-size: 40px;
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+#date {
+  font-size: 16px;
+  color: #64748b;
+}
+
+
+/* ==========================================
+   4. NAVIGATION & THEME BUTTONS
+   ========================================== */
+button {
+  padding: 10px 15px;
+  font-size: 14px;
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+  cursor: pointer;                 /* Changes mouse cursor to a pointing hand */
+  background-color: #ffffff;
+  color: #1e293b;
+}
+
+/* Hover style for the basic theme buttons */
+button:hover {
+  background-color: #4f46e5;
+  color: #ffffff;
+}
+
+
+/* ==========================================
+   5. TASK MANAGER (Inputs & Lists)
+   ========================================== */
+#taskInput {
+  width: 70%;                      /* Takes up most of the row width */
+  padding: 10px;
+  font-size: 16px;
+  border: 2px solid #e2e8f0;
+  border-radius: 8px;
+}
+
+#adbtn {
+  width: 25%;                      /* Sits nicely next to the input field */
+  background-color: #4f46e5;       /* Filled blue button */
+  color: #ffffff;
+  border: none;
+}
+
+#adbtn:hover {
+  background-color: #4338ca;       /* Darker blue when hovered */
+}
+
+#taskList {
+  list-style-type: none;           /* Removes default bullet points */
+  margin-top: 15px;
+  padding: 0;
+}
+
+#taskList li {
+  background-color: #ffffff;
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom: 8px;
+  border: 1px solid #e2e8f0;
+}
+
+/* Delete button layout inside the list item */
+.delete-btn {
+  background-color: #ef4444;       /* Solid red button background */
+  color: #ffffff;
+  border: none;
+  float: right;                    /* Pushes the button to the right side of the item */
+}
+
+.delete-btn:hover {
+  background-color: #dc2626;       /* Darker red when hovered */
+}
+
+
+/* ==========================================
+   6. PROGRESS BAR & FOOTER
+   ========================================== */
+progress {
+  width: 100%;                     /* Fills out the entire available width */
+  height: 15px;
+  margin-top: 10px;
+  margin-bottom: 20px;
+}
+
+h4 {
+  color: #4f46e5;
+  font-style: italic;
+}
